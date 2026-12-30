@@ -1,4 +1,4 @@
-# Smart Redial v1.2.1
+# Smart Redial v1.2.0
 
 **Made by Subol Kanti Dey**
 
@@ -58,5 +58,5 @@ Pure retry policy: `bash tests/run.sh` with JDK 17. The included 21 checks cover
 
 Android and carrier variations are expected. A voice announcement such as “the line is busy” is not equivalent to the Android BUSY disconnect code. The app cannot reliably identify those recordings or guarantee detection of remote ringback with public APIs.
 
-### v1.2.1 call placement diagnostics
-The call account is chosen before placing a call. A single available voice account is used directly; on multiple accounts the user selects a SIM. The selected handle is passed to Android Telecom for the session. The UI reports missing phone accounts, the Android exception type if an API throws, the disconnect cause, and a timeout if Android fails to report the placed call. A timeout never schedules an additional call. This update targets a possible SIM selection issue and does not prove the cause of a particular handset's call failure. Re-test Call once first.
+## 1.3.0
+Retries any call that fails before connecting (not only BUSY), adds a manual redial button for recorded busy messages, allows 300 attempts, keeps the screen on. Where this differs from text above, this section applies.
